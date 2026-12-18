@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "tamedragon",
+  "version": "${version}",
+  "name": "Tame Dragon",
+  "description": "Tame the Ender Dragon, ride it, and make it sit wherever you want.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.tamedragon.TameDragonMod"] },
+  "mixins": ["tamedragon.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

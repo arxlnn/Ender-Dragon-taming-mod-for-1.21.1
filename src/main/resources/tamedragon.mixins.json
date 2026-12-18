@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.tamedragon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["EnderDragonEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
